@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "App (menu: enviar notificação / demonstração)",
+      "request": "launch",
+      "mainClass": "br.com.notificacao.App",
+      "console": "integratedTerminal"
+    },
+    {
+      "type": "java",
+      "name": "Testes",
+      "request": "launch",
+      "mainClass": "br.com.notificacao.TestesPadroes",
+      "console": "integratedTerminal"
+    }
+  ]
+}
